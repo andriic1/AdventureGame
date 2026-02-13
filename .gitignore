@@ -1,0 +1,17 @@
+# Installers
+*.exe
+*.msi
+*.zip
+
+# System files
+node_modules/
+.DS_Store
+*.log
+
+# Large benchmark files
+Cinebench2026_win_x86_64/
+DB_uzdevumi_Dmitrijs_Godzjura_3IT.zip
+
+# IDE
+.vscode/
+.idea/
